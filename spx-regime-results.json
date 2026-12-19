@@ -1,0 +1,78 @@
+{
+  "datetime": "2026-12-19T01:29:24.634824",
+  "background_color": "red",
+  "above_200ma": false,
+  "weekly_macd_green": false,
+  "VIX_close": 17.39,
+  "nyse_cumulative_ad_zscore": false,
+  "mmth_cross": false,
+  "mmtw_cross": false,
+  "mmfi_cross": false,
+  "vix_bollinger_exit": false,
+  "combined_mm_signals": 3,
+  "readings": {
+    "data_date": "2026-12-18",
+    "spx_close": 7301.33,
+    "spx_200ma": 7379.4145499999995,
+    "nyse_ad_zscore": -1.0879882806451178,
+    "nyse_ad_zscore_threshold": -1.0,
+    "mm_threshold": 50.0,
+    "mm_indicators": {
+      "MMTW": {
+        "period": 20,
+        "value": 44.42,
+        "below_threshold": true
+      },
+      "MMFI": {
+        "period": 50,
+        "value": 35.83,
+        "below_threshold": true
+      },
+      "MMTH": {
+        "period": 200,
+        "value": 34.64,
+        "below_threshold": true
+      }
+    },
+    "vix_close": 17.39,
+    "vix_percent_b": 0.14588474441544308,
+    "qqq_regime": {
+      "background_color": "red",
+      "qqq_close": 677.9,
+      "qqq_200ma": 687.1411,
+      "nd_threshold": 50.0,
+      "combined_nd_signals": 2,
+      "nd_indicators": {
+        "NDTW": {
+          "period": 20,
+          "value": 64.35,
+          "below_threshold": false
+        },
+        "NDFI": {
+          "period": 50,
+          "value": 47.52,
+          "below_threshold": true
+        },
+        "NDTH": {
+          "period": 200,
+          "value": 49.5,
+          "below_threshold": true
+        }
+      },
+      "vol_latch": {
+        "enabled": true,
+        "lookback": 10,
+        "realized_vol": 34.68461814345984,
+        "out_level": 35.0,
+        "in_level": 20.0,
+        "red": true
+      }
+    },
+    "weekly_macd": {
+      "macd": -37.12363078463022,
+      "signal": 36.14364242639962,
+      "histogram": -73.26727321102985,
+      "green": false
+    }
+  }
+}
