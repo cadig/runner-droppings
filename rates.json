@@ -1,0 +1,32 @@
+{
+  "fed_funds": {
+    "label": "Fed Funds (effective)",
+    "value": 4.14,
+    "asof": "2026-12-30",
+    "change_1y": 0.5
+  },
+  "us03m": {
+    "label": "3M",
+    "value": 4.424,
+    "asof": "2026-12-31",
+    "change_1y": 0.785
+  },
+  "us02y": {
+    "label": "2Y",
+    "value": 4.983,
+    "asof": "2026-12-31",
+    "change_1y": 1.508
+  },
+  "us10y": {
+    "label": "10Y",
+    "value": 5.2,
+    "asof": "2026-12-31",
+    "change_1y": 1.037
+  },
+  "us30y": {
+    "label": "30Y",
+    "value": 5.581,
+    "asof": "2026-12-31",
+    "change_1y": 0.74
+  }
+}
